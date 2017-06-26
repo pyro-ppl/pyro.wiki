@@ -32,9 +32,9 @@
 * * [ ] Vectorized mapdata when data is tensor.
 * * [ ] Possibly have a different call with contract that obs_fn be independent and data parallel?
 * * [ ] CUDA
-* * [ ] typechecking a global state. handle at param store level ?
-* *   - have to type dist variables, data, params
-* * [ ] Helpers to make code cleaner: 
+* * [ ] typechecking a global state. handle at param store level ? have to type dist variables, data, params
+
+* [ ] Helpers to make code cleaner: 
 * * [ ] pyro.ones etc st don't need Variable.
 * * [ ] something like the stats operator ~, ie sample+assign.
 * * [ ] pyro.params initialization options. see torch.nn.init...

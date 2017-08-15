@@ -19,7 +19,10 @@ Put any model / example that might be an anchor candidate here. We'll sort them 
 Ideally each example is a model with a target data set and a reference result from a paper.
 
 * VAE
+  * [VLAE, LVAE, etc](https://hackmd.io/s/ryZo4rmZ-)
+  * [Variational Inference with Normalizing Flows](https://arxiv.org/abs/1505.05770)
 * Classifier
+  * Bayesian linear/logistic regression; Bayesian neural net
 * Semi-supervised classifier
 * Some mixture models (which?)
 * A model with stochastic recursion ([AIR](https://arxiv.org/abs/1603.08575)? Grammar?)
@@ -27,7 +30,17 @@ Ideally each example is a model with a target data set and a reference result fr
 * LDA?
 * DMM?
 * VRNN / RVAE?
-* Something on imagenet (to verify scaling)
+   * [Generating Sentences from a Continuous Space](https://arxiv.org/abs/1511.06349)
+* Something on ImageNet (to verify scaling)
+* Bayesian RL
+  * Policy gradient
+* [DRAW](https://arxiv.org/abs/1502.04623)
+* Some active learning example
+  * [Deep Bayesian Active Learning with Image Data](https://arxiv.org/abs/1703.02910)
+* Collaborative filtering
+  * Probabilistic matrix factorization
+    * Probabilistic PCA
+  * [Collaborative filtering + deep regression](https://arxiv.org/abs/1611.00384)
 
 (What models are used as demos in our favorite VI papers? In edward?)
 

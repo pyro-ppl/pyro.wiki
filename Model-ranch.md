@@ -23,6 +23,8 @@ Ideally each example is a model with a target data set and a reference result fr
   * [Variational Inference with Normalizing Flows](https://arxiv.org/abs/1505.05770)
 * Classifier
   * Bayesian linear/logistic regression; Bayesian neural net
+* vanilla linear and logistic regression
+* cute bayesian robust modeling example, e.g. something like the examples in https://arxiv.org/pdf/1510.05078.pdf
 * Semi-supervised classifier
 * Some mixture models (which?)
 * A model with stochastic recursion ([AIR](https://arxiv.org/abs/1603.08575)? Grammar?)

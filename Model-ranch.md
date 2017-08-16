@@ -30,7 +30,7 @@ Ideally each example is a model with a target data set and a reference result fr
 * A model with stochastic recursion ([AIR](https://arxiv.org/abs/1603.08575)? Grammar?)
 * An inverse simulation model?
 * LDA?
-* DMM?
+* DMM/[DVBF](https://arxiv.org/abs/1605.06432)?
 * VRNN / RVAE?
    * [Generating Sentences from a Continuous Space](https://arxiv.org/abs/1511.06349)
 * Something on ImageNet (to verify scaling)

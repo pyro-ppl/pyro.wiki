@@ -21,6 +21,7 @@ Ideally each example is a model with a target data set and a reference result fr
 * VAE
   * [VLAE, LVAE, etc](https://hackmd.io/s/ryZo4rmZ-)
   * [Variational Inference with Normalizing Flows](https://arxiv.org/abs/1505.05770)
+* Sigmoid belief net
 * Classifier
   * Bayesian linear/logistic regression; Bayesian neural net
 * vanilla linear and logistic regression
@@ -29,7 +30,7 @@ Ideally each example is a model with a target data set and a reference result fr
 * Some mixture models (which?)
 * A model with stochastic recursion ([AIR](https://arxiv.org/abs/1603.08575)? Grammar?)
 * An inverse simulation model?
-* LDA?
+* LDA? (Could use same dataset as [AVITM](https://openreview.net/pdf?id=BybtVK9lg)? Their model looks similar to what we did for DAIPP.)
 * DMM/[DVBF](https://arxiv.org/abs/1605.06432)?
 * VRNN / RVAE?
    * [Generating Sentences from a Continuous Space](https://arxiv.org/abs/1511.06349)

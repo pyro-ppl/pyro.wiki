@@ -45,11 +45,14 @@ Ideally each example is a model with a target data set and a reference result fr
     * Probabilistic PCA
   * [Collaborative filtering + deep regression](https://arxiv.org/abs/1611.00384)
 
-(What models are used as demos in our favorite VI papers? In edward?)
 
-
-# Prioritized
+# Prioritized anchor candidates
 
 ### Gold
+
+* VAE
+* AIR
+
+
 
 ### Silver

@@ -24,18 +24,18 @@ Ideally each example is a model with a target data set and a reference result fr
 * Sigmoid belief net
 * Classifier
   * Bayesian linear/logistic regression; Bayesian neural net
-* vanilla linear and logistic regression
+* vanilla linear and logistic/[probit](https://arxiv.org/pdf/1611.00328.pdf) regression
 * cute bayesian robust modeling example, e.g. something like the examples in https://arxiv.org/pdf/1510.05078.pdf
 * Semi-supervised classifier
 * Some mixture models (which?)
 * A model with stochastic recursion ([AIR](https://arxiv.org/abs/1603.08575)? Grammar?)
 * An inverse simulation model?
 * LDA? (Could use same dataset as [AVITM](https://openreview.net/pdf?id=BybtVK9lg)? Their model looks similar to what we did for DAIPP.)
-* DMM/[DVBF](https://arxiv.org/abs/1605.06432)?
+* DMM/[DVBF](https://arxiv.org/abs/1605.06432)/[DKF](https://arxiv.org/pdf/1511.05121.pdf)?
 * VRNN / RVAE?
    * [Generating Sentences from a Continuous Space](https://arxiv.org/abs/1511.06349)
 * Something on ImageNet (to verify scaling)
-* Bayesian RL
+* Bayesian RL [survey](https://arxiv.org/pdf/1609.04436.pdf)
   * Policy gradient
 * [DRAW](https://arxiv.org/abs/1502.04623)
 * Some active learning example

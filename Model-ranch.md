@@ -21,7 +21,7 @@ Ideally each example is a model with a target data set and a reference result fr
 * VAE
   * [VLAE, LVAE, etc](https://hackmd.io/s/ryZo4rmZ-)
   * [Variational Inference with Normalizing Flows](https://arxiv.org/abs/1505.05770)
-* Sigmoid belief net
+* [Sigmoid belief net](https://arxiv.org/abs/1402.0030)
 * Classifier
   * Bayesian linear/logistic regression; Bayesian neural net
 * vanilla linear and logistic/[probit](https://arxiv.org/pdf/1611.00328.pdf) regression

@@ -31,7 +31,7 @@ Ideally each example is a model with a target data set and a reference result fr
 * A model with stochastic recursion ([AIR](https://arxiv.org/abs/1603.08575)? Grammar?)
 * An inverse simulation model?
 * LDA? (Could use same dataset as [AVITM](https://openreview.net/pdf?id=BybtVK9lg)? Their model looks similar to what we did for DAIPP.)
-* DMM/[DVBF](https://arxiv.org/abs/1605.06432)/[DKF](https://arxiv.org/pdf/1511.05121.pdf)?
+* [DMM](https://arxiv.org/abs/1609.09869) (DMM subsumes [DKF](https://arxiv.org/pdf/1511.05121.pdf)) / [DVBF](https://arxiv.org/abs/1605.06432)?
 * VRNN / RVAE?
    * [Generating Sentences from a Continuous Space](https://arxiv.org/abs/1511.06349)
 * Something on ImageNet (to verify scaling)

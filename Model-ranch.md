@@ -28,7 +28,7 @@ Ideally each example is a model with a target data set and a reference result fr
   * Bayesian linear/logistic regression; Bayesian neural net
 * vanilla linear and logistic/[probit](https://arxiv.org/pdf/1611.00328.pdf) regression
 * cute bayesian robust modeling example, e.g. something like the examples in https://arxiv.org/pdf/1510.05078.pdf
-* Semi-supervised classifier
+* [Semi-Supervised VAE](https://arxiv.org/abs/1406.5298) 
 * Some mixture models (which?)
 * A model with stochastic recursion ([AIR](https://arxiv.org/abs/1603.08575)? Grammar?)
 * An inverse simulation model?
@@ -56,8 +56,8 @@ Ideally each example is a model with a target data set and a reference result fr
 ### Gold
 
 * VAE
-* AIR
-
+* [AIR](https://arxiv.org/abs/1603.08575)
+* [Semi-Supervised VAE](https://arxiv.org/abs/1406.5298)
 
 
 ### Silver

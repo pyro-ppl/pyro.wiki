@@ -12,6 +12,7 @@ Some concepts / components to cover with the examples:
 * Discrete variables and their estimators
 * IID and time-series
 * Non-elbo objectives
+* Poisson process and extensions
 
 ## All the examples
 Put any model / example that might be an anchor candidate here. We'll sort them out below.
@@ -45,6 +46,8 @@ Ideally each example is a model with a target data set and a reference result fr
   * Probabilistic matrix factorization
     * Probabilistic PCA
   * [Collaborative filtering + deep regression](https://arxiv.org/abs/1611.00384)
+* GP regression and classification on UCI datasets
+* log-Gaussian Cox process (Poisson process with GP intensity), maybe applied to basketball data?
 
 
 # Prioritized anchor candidates

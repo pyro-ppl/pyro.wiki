@@ -47,6 +47,7 @@ Ideally each example is a model with a target data set and a reference result fr
     * Probabilistic PCA
   * [Collaborative filtering + deep regression](https://arxiv.org/abs/1611.00384)
 * GP regression and classification on UCI datasets
+  * [GPs in PyTorch](https://github.com/jrg365/gpytorch)
 * log-Gaussian Cox process (Poisson process with GP intensity), maybe applied to basketball data?
 
 

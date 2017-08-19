@@ -25,7 +25,8 @@ Ideally each example is a model with a target data set and a reference result fr
 * NADE (or other scaleable density estimation models)
 * [Sigmoid belief net](https://arxiv.org/abs/1402.0030)
 * Classifier
-  * Bayesian linear/logistic regression; Bayesian neural net
+  * Bayesian linear/logistic regression; 
+  * Bayesian neural net (paper with good VI BNN benchmark?)
 * vanilla linear and logistic/[probit](https://arxiv.org/pdf/1611.00328.pdf) regression
 * cute bayesian robust modeling example, e.g. something like the examples in https://arxiv.org/pdf/1510.05078.pdf
 * [Semi-Supervised VAE](https://arxiv.org/abs/1406.5298) 
@@ -56,8 +57,10 @@ Ideally each example is a model with a target data set and a reference result fr
 ### Gold
 
 * VAE
-* [AIR](https://arxiv.org/abs/1603.08575)
 * [Semi-Supervised VAE](https://arxiv.org/abs/1406.5298)
-
+* [AIR](https://arxiv.org/abs/1603.08575)
+* [DMM](https://arxiv.org/abs/1609.09869) and/or [DVBF](https://arxiv.org/abs/1605.06432)
+* Bayesian regression
+* Bayesian NN
 
 ### Silver

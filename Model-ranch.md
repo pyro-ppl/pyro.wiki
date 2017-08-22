@@ -50,7 +50,8 @@ Ideally each example is a model with a target data set and a reference result fr
 * GP regression and classification on UCI datasets
   * [GPs in PyTorch](https://github.com/jrg365/gpytorch)
 * log-Gaussian Cox process (Poisson process with GP intensity), maybe applied to basketball data?
-
+* A state-of-the-art language model (even if it's not variational)
+  * [AWD-LSTM](https://github.com/salesforce/awd-lstm-lm)
 
 # Prioritized anchor candidates
 

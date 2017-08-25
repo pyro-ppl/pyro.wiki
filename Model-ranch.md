@@ -52,12 +52,13 @@ Ideally each example is a model with a target data set and a reference result fr
 * log-Gaussian Cox process (Poisson process with GP intensity), maybe applied to basketball data?
 * A state-of-the-art language model (even if it's not variational)
   * [AWD-LSTM](https://github.com/salesforce/awd-lstm-lm)
+* IW-ELBo eg [IWAE](https://arxiv.org/abs/1509.00519)
 
 # Prioritized anchor candidates
 
 ### Gold
 
-* VAE
+* VAE (and friends? [IWAE](https://arxiv.org/abs/1509.00519), normalizing flows)
 * [Semi-Supervised VAE](https://arxiv.org/abs/1406.5298)
 * [AIR](https://arxiv.org/abs/1603.08575)
 * [DMM](https://arxiv.org/abs/1609.09869) and/or [DVBF](https://arxiv.org/abs/1605.06432)

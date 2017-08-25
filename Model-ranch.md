@@ -22,6 +22,7 @@ Ideally each example is a model with a target data set and a reference result fr
 * VAE
   * [VLAE, LVAE, etc](https://hackmd.io/s/ryZo4rmZ-)
   * [Variational Inference with Normalizing Flows](https://arxiv.org/abs/1505.05770)
+  * IW-ELBo eg [IWAE](https://arxiv.org/abs/1509.00519)
 * [NADE](https://arxiv.org/abs/1605.02226) (or other scaleable density estimation models -- normalizing flows?)
 * [Sigmoid belief net](https://arxiv.org/abs/1402.0030)
 * Classifier
@@ -52,7 +53,6 @@ Ideally each example is a model with a target data set and a reference result fr
 * log-Gaussian Cox process (Poisson process with GP intensity), maybe applied to basketball data?
 * A state-of-the-art language model (even if it's not variational)
   * [AWD-LSTM](https://github.com/salesforce/awd-lstm-lm)
-* IW-ELBo eg [IWAE](https://arxiv.org/abs/1509.00519)
 
 # Prioritized anchor candidates
 

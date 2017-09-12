@@ -12,3 +12,5 @@ Here is where we can collect our development do's and dont's (This will be put i
 - Link to issue in the PR description
 - Description of what changes were made and why, tests added
 - (Temp) If travis fails due to stochasticity, add a comment noting that so future reviewers wont have to click into each test.
+- If submitting a PR, add a label to mark it ready for review and merging
+- If a core contributor and assigned to review a PR marked as ready, either submit a complete review within 48 hours or unassign yourself and find a replacement reviewer

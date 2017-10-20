@@ -1,34 +1,39 @@
-
 # Intro tutorial
+
+What is the point of all this?
+
+Design principles of Pyro.
 
 ## Types of things in Pyro
 
 distributions: sample, score
 stochastic functions (SFs): 
-  pyro.sample + deterministic python,
-  pyro.param: model families
-conditioned stochastic functions (CSF): observe(model, {name: val}), pyro.sample(name, dist, observation=val)
+  pyro.sample + deterministic python
+model families:
+  pyro.param
+conditioned stochastic functions (CSF): 
+  observe(model, {name: val}) AKA pyro.sample(name, dist, observation=val)
 
-SVI: divergence reduction
+SVI: divergence reduction (currently just ELBo)
   guides: mean field, amortized
   explicit mini-batching...
+
+marking independence: irange, iarange
+  minibatches
+  other things that exploit independence
 
 from CSFs back to explicit distributions: 
   search+marginalize
   importance+marginalize
   (SVI+)importance+marginalize
 
-marking independence: irange, iarange
-  minibatches
-
 ## Things to know
 
-- Generalized objective and the pain reinforce
+- Generalized objective and the pain of reinforce
 - Variance reduction: dependence tracking, baselines
 
 ## VAE
 
-## poutines??
 
 # Bayesian Regression
 
@@ -37,4 +42,9 @@ marking independence: irange, iarange
 # AIR
 
 # SS-VAE
+
+
+# Under the hood, and other advanced topics
+
+## Poutines and implementation of objectives
 

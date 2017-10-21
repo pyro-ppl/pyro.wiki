@@ -6,26 +6,26 @@ Design principles of Pyro.
 
 ## Types of things in Pyro
 
-distributions: sample, score
-stochastic functions (SFs): 
-  pyro.sample + deterministic python
-model families:
-  pyro.param
-conditioned stochastic functions (CSF): 
-  observe(model, {name: val}) AKA pyro.sample(name, dist, observation=val)
+- distributions: sample, score
+- stochastic functions (SFs): 
+  - pyro.sample + deterministic python
+- model families:
+  - pyro.param
+- conditioned stochastic functions (CSF): 
+  - observe(model, {name: val}) AKA pyro.sample(name, dist, observation=val)
 
 SVI: divergence reduction (currently just ELBo)
-  guides: mean field, amortized
-  explicit mini-batching...
+  - guides: mean field, amortized
+  - explicit mini-batching...
 
 marking independence: irange, iarange
-  minibatches
-  other things that exploit independence
+  - minibatches
+  - other things that exploit independence
 
 from CSFs back to explicit distributions: 
-  search+marginalize
-  importance+marginalize
-  (SVI+)importance+marginalize
+  - search+marginalize
+  - importance+marginalize
+  - (SVI+)importance+marginalize
 
 ## Things to know
 
@@ -37,7 +37,7 @@ from CSFs back to explicit distributions:
 
 # Bayesian Regression
 
-# DMM
+# [DMM](https://github.com/uber/pyro/blob/195984595a847580f326a7a9e6b1cd4eead66b53/tutorial/dmm/dmm_tutorial.ipynb)
 
 # AIR
 

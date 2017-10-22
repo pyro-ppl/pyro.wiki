@@ -1,8 +1,29 @@
-# Intro tutorial
+# Intro
 
-What is the point of all this?
+## Why Pyro, why now?
 
-Design principles of Pyro.
+### Why probabilistic modeling?
+### Why (universal) probabilistic programs?
+### Why deep probabilistic models?
+### Why inference by optimization?
+
+## Pyro design principles
+
+- Universal: 
+- Scaleable 
+- Flexible
+- Minimal
+
+## Who is Pyro for?
+
+We expect Pyro to be especially useful to certain groups of users:
+
+- Probabilistic modelers who want to leverage large data sets and deep networks.
+- Torch users who want easy to use Bayesian computation.
+- 
+
+
+# Pyro basics
 
 ## Types of things in Pyro
 

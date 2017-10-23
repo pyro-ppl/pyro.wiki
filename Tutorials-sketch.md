@@ -1,5 +1,11 @@
 # Intro
 
+Uber doesn't have one AI problem it has thousands. Solving these problems will require bringing state-of-the-art AI techniques together with the rich expertise of data scientists, engineers, and domain experts. That is why we are exploring a tool-first approach to development: make the tools that will enable us and others to make the next generation of AI solutions.
+
+Uber AI labs is ecumenical both in terms of the applications we are exploring, and the techniques we use: we are bringing the tribes of AI together into one community. We have world-class experts in deep learning, Bayesian methods, evolutionary computation, and reinforcement learning. The Pyro PPL brings together the best of modern deep learning, Bayesian modeling, and software abstraction: it is a modern, universal, deep probabilistic programming language.
+
+We are releasing Pyro as open source software because we believe that the ideas to solve AI will come from a collective effort: a world-wide community of people with diverse viewpoints. By open sourcing Pyro we hope not only to contribute our work to the world, but to encourage the scientific world to collaborate on making AI tools better, easier, and more open.
+
 ## Why Pyro, why now?
 
 ### Why probabilistic modeling?

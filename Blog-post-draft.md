@@ -36,3 +36,9 @@ In summary:
 - Scaleable: Pyro scales to large data sets with little overhead compare to hand-written code. How? By building modern black-box optimization techniques that use mini-batches to approximate inference.
 - Minimal: Pyro is agile and maintainable. How? Pyro is implemented with a small core of powerful, composeable abstractions. Wherever possible the heavy lifting is delegated to Pytorch and other libraries.
 - Flexible: Pyro aims for automation when you want it, control when you need it. How? Pyro uses high-level abstractions to express generative and inference models, while allowing experts easy-access to customize inference.
+
+## A snapshot of the Pyro system
+
+describe key implementation ideas?
+
+give a quick intro / hello world?

@@ -10,7 +10,7 @@ Pyro is very much a work in progress: both incomplete and unstable. We are relea
 
 ## Why Pyro, why now?
 
-Probability is the mathematics of reasoning under uncertainty (much a calculus is the mathematics for reasoning of rates of change). Models built in the language of probability can capture complex reasoning, can know what they don't know, and can uncover the the structure in data without supervision. 
+Probability is the mathematics of reasoning under uncertainty (much a calculus is the mathematics for reasoning of rates of change). Models built in the language of probability can capture complex reasoning, can know what they don't know, and can uncover the the structure in data without supervision. Further, probability provides a way for human experts to provide knowledge to AI systems, in the form of *prior beliefs*.
 
 Specifying probabilistic models directly can be cumbersome, and implementing them very error-prone. Probabilistic programming languages (PPLs) solve these problem by marrying probability with the representational power of programs. A probabilistic program represents a generative story about data: a mix of ordinary deterministic computation and values randomly sampled from distributions. The probabilities are implicit in this representation; there is no need to derive formulas. And yet this specification is also universal: any computable probabilistic model can be written in this way.
 
@@ -20,25 +20,35 @@ By observing the outcome of a probabilistic program we can describe an inference
 Probabilistic programming systems provide universal inference algorithms . Think of this as the compiler for a PPL
 
 
-Optimization based inference. AD. Amortization. Deep learnings.
+Optimization based inference. AD, pytorch. Amortization. Deep learnings.
+
+Deep probabilistic models.
+
+
 
 In summary:
 
-- **Why probabilistic modeling?** To correctly capture uncertainty in models and predictions. For unsupervised and semi-supervised learning.
+- **Why probabilistic modeling?** To correctly capture uncertainty in models and predictions. For unsupervised and semi-supervised learning. To provide AI systems with declarative prior knowledge.
 - **Why (universal) probabilistic programs?** To provide a clear and high-level, but complete, language for specifying complex models.
 - **Why deep probabilistic models?** To learn generative knowledge from data. To reify knowledge of how to do inference.
 - **Why inference by optimization?** To enable scaling to large data. To leverage advances in modern optimization and variational inference.
 
+## A snapshot of the Pyro language
 
-## Pyro design principles
+give a quick intro / hello world?
+
+## Pyro design principles and key implementation ideas
+
+In developing Pyro we've aimed to satisfy four principles:
 
 - Universal: Pyro is a *universal* PPL -- it can represent any computable probability distribution. How? By starting from a universal language with iteration and recursion (Python), and then adding random sampling, observation, and inference.
 - Scaleable: Pyro scales to large data sets with little overhead compare to hand-written code. How? By building modern black-box optimization techniques that use mini-batches to approximate inference.
 - Minimal: Pyro is agile and maintainable. How? Pyro is implemented with a small core of powerful, composeable abstractions. Wherever possible the heavy lifting is delegated to Pytorch and other libraries.
 - Flexible: Pyro aims for automation when you want it, control when you need it. How? Pyro uses high-level abstractions to express generative and inference models, while allowing experts easy-access to customize inference.
 
-## A snapshot of the Pyro system
+These principles often pull the implementation in opposite directions. We've borrowed a lot of techniques from previous PPL efforts, and found a few new ideas to help:
 
-describe key implementation ideas?
+- Compositional effect handlers
+- **What else should we highlight?**
 
-give a quick intro / hello world?
+

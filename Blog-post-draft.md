@@ -12,19 +12,13 @@ Pyro is very much a work in progress: both incomplete and unstable. We are relea
 
 Probability is the mathematics of reasoning under uncertainty (much a calculus is the mathematics for reasoning of rates of change). Models built in the language of probability can capture complex reasoning, can know what they don't know, and can uncover the the structure in data without supervision. Further, probability provides a way for human experts to provide knowledge to AI systems, in the form of *prior beliefs*.
 
-Specifying probabilistic models directly can be cumbersome, and implementing them very error-prone. Probabilistic programming languages (PPLs) solve these problem by marrying probability with the representational power of programs. A probabilistic program represents a generative story about data: a mix of ordinary deterministic computation and values randomly sampled from distributions. The probabilities are implicit in this representation; there is no need to derive formulas. And yet this specification is also universal: any computable probabilistic model can be written in this way.
+Specifying probabilistic models directly can be cumbersome, and implementing them very error-prone. Probabilistic programming languages (PPLs) solve these problem by marrying probability with the representational power of programs. A probabilistic program is a mix of ordinary deterministic computation and values randomly sampled from distributions that represents a generative story about data. The probabilities are implicit in this representation; there is no need to derive formulas. And yet this specification is also universal: any computable probabilistic model can be written in this way. Pyro builds on full python as it's base language, making it clear and familiar.
 
-Pyro builds on full python
+By observing the outcome of a probabilistic program we can describe an inference problem, roughly "what must be true if this random choice had a certain observed value?" Probabilistic programming systems provide universal inference algorithms, that can perform inference with little intervention from the user. Think of this as the compiler for a PPL: it allows us to divide labor between the modeler and the inference expert.
 
-By observing the outcome of a probabilistic program we can describe an inference problem, roughly "what must be true if this random choice had a certain observed value?"
-Probabilistic programming systems provide universal inference algorithms . Think of this as the compiler for a PPL
+Yet inference is the key challenge for probabilistic modeling, and non-scalable inference is the main failure mode of PPLs. Recent advances, leveraging the power of deep learning, have opened a new approach to probabilistic inference and PPL implementation. The key idea is to describe inference in a model as an *inference model*, called a *guide* in Pyro. (This is actually an old idea that goes back at least to the Helmholtz machine.) Just as a model is a generative story for the data, a guide is a generative story to go from the data to latent choices. Of course, we can't simply write down the correct guide (that's why inference is hard). Instead we use the *variational* approach: we specify a parameterized family of guides (and optionally models) and then solve an optimization problem: move the guide toward the posterior of the model. This optimization can be automated thanks to *automatic differentiation*, a technique for efficiently computing the gradient of a program, and several tricks for estimating the gradient of an expectation. Pyro builds on the awesome PyTorch library, which includes automatic differentiation using very fast, GPU accelerated, tensor math.
 
-
-Optimization based inference. AD, pytorch. Amortization. Deep learnings.
-
-Deep probabilistic models.
-
-
+The result is automatic optimization-based inference that is flexible and scaleable to large data sets. There is also another pleasant effect: both the generative models and the inference guides can include deep neural networks as components. The resulting *deep probabilistic models* have shown great promise in recent work, especially for unsupervised and semi-supervised machine learning problems.
 
 In summary:
 

@@ -51,6 +51,7 @@ These principles often pull the implementation in opposite directions. We've bor
 
 # TODOS
 
+- add links to web page, github repo, tutorials.
 - add a hello world example? or perhaps just link to the tutorials?
 - say more about design and lessons learned.
 - other sections / content we need?

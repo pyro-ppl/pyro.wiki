@@ -6,13 +6,21 @@ Uber AI labs is ecumenical both in terms of the applications we are exploring, a
 
 We are releasing Pyro as open source software because we believe that the ideas to solve AI will come from a collective effort: a world-wide community of people with diverse viewpoints. By open sourcing Pyro we hope not only to contribute our work to the world, but to encourage the scientific world to collaborate on making AI tools better, easier, and more open.
 
+Pyro is very much a work in progress: both incomplete and unstable. We are releasing it now to engage with the probabilistic programming and deep learning communities, and because we have found that it is already useful for research, even in it's alpha state. We expect Pyro to currently be of most interest to probabilistic modelers who want to leverage large data sets and deep networks, to PyTorch users who want easy-to-use Bayesian computation, and to data scientists ready to explore the ragged edge of new tech.
+
 ## Why Pyro, why now?
 
 Probability is the mathematics of reasoning under uncertainty (much a calculus is the mathematics for reasoning of rates of change). Models built in the language of probability can capture complex reasoning, can know what they don't know, and can uncover the the structure in data without supervision. 
 
-Specifying probabilistic models 
+Specifying probabilistic models directly can be cumbersome, and implementing them very error-prone. Probabilistic programming languages (PPLs) solve these problem by marrying probability with the representational power of programs. A probabilistic program represents a generative story about data: a mix of ordinary deterministic computation and values randomly sampled from distributions. The probabilities are implicit in this representation; there is no need to derive formulas. And yet this specification is also universal: any computable probabilistic model can be written in this way.
+
+Pyro builds on full python
+
+By observing the outcome of a probabilistic program we can describe an inference problem, roughly "what must be true if this random choice had a certain observed value?"
+Probabilistic programming systems provide universal inference algorithms . Think of this as the compiler for a PPL
 
 
+Optimization based inference. AD. Amortization. Deep learnings.
 
 In summary:
 
@@ -28,12 +36,3 @@ In summary:
 - Scaleable: Pyro scales to large data sets with little overhead compare to hand-written code. How? By building modern black-box optimization techniques that use mini-batches to approximate inference.
 - Minimal: Pyro is agile and maintainable. How? Pyro is implemented with a small core of powerful, composeable abstractions. Wherever possible the heavy lifting is delegated to Pytorch and other libraries.
 - Flexible: Pyro aims for automation when you want it, control when you need it. How? Pyro uses high-level abstractions to express generative and inference models, while allowing experts easy-access to customize inference.
-
-
-## Who is Pyro for?
-
-We expect Pyro to be especially useful to certain groups of users:
-
-- Probabilistic modelers who want to leverage large data sets and deep networks.
-- Torch users who want easy to use Bayesian computation.
-- 

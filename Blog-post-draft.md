@@ -1,5 +1,7 @@
 # Announcing Pyro, a tool for deep probabilistic programming
 
+We are pleased to announce the open source release of the Pyro probabilistic programming language! Pyro is a tool for deep probabilistic modeling, unifying the best of modern deep learning and Bayesian modeling. The goal of Pyro is to accelerate research and applications of these techniques, and make them accessible to a broader community.
+
 Uber doesn't have one AI problem it has thousands. Solving these problems will require bringing state-of-the-art AI techniques together with the rich expertise of data scientists, engineers, and users. That is why we are exploring a tool-first approach to development: make the tools that will enable us and others to make the next generation of AI solutions.
 
 Uber AI labs is ecumenical both in terms of the applications we are exploring, and the techniques we use: we are bringing the tribes of AI together into one community. We have world-class experts in deep learning, Bayesian methods, evolutionary computation, and reinforcement learning. The Pyro PPL brings together the best of modern deep learning, Bayesian modeling, and software abstraction: it is a modern, universal, deep probabilistic programming language.
@@ -46,3 +48,12 @@ These principles often pull the implementation in opposite directions. We've bor
 - **What else should we highlight?**
 
 
+
+# TODOS
+
+- add a hello world example? or perhaps just link to the tutorials?
+- say more about design and lessons learned.
+- other sections / content we need?
+- add references throughout.
+- add some pretty pictures?
+- edit the whole thing, especially: uniform technical level, smooth out the story. 

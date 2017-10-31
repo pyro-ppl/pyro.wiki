@@ -1,6 +1,6 @@
 An early sketch of bayesian neural networks:
 
-```
+```py
 '''
 To make a neural net bayesian we need to make the params into random vars, and guide them if we want VI.
 

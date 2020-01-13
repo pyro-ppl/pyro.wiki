@@ -1,0 +1,3 @@
+- 2017-11-10 [PyTorch Distributions](https://docs.google.com/document/d/1wnABg0cdyaVMr-Xqz_brHBwnPJuzTeSk3Oqko2HHSfE/edit?usp=sharing)
+- 2019-01-27 [Functional Tensors](https://docs.google.com/document/d/1NVlfQnNQ0Aebg8vfIGcJKsnSqAhB4bbClQrb5dwm2OM/edit?usp=sharing)
+- 2019-09-16 [pyro.generic](https://docs.google.com/document/d/1pmncWzEpnHcCnGiP50kpRl8oaGW5vcIkZn2jQNJ5g88/edit?usp=sharing)

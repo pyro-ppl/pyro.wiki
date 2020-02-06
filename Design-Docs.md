@@ -1,5 +1,6 @@
 This page collects design documents for Pyro and Pyro subprojects (Funsor, Numpyro, Pyro-api).
 
+- 2020-02-06 [Funsors in Pyro & NumPyro](https://docs.google.com/document/d/1krMFBb0Z9J_Ve91QLK0_Y9FNig4hDp15A3m9Az1k01c/edit?usp=sharing)
 - 2020-01-13 [Backend-agnostic Funsor](https://docs.google.com/document/d/1HStc-F668gU8PIYfNiv2jHWeYzz5E_7K7w4c-gRb2es/edit?usp=sharing)
 - 2020-01-10 [pyro.barrier](https://github.com/fritzo/barrier-design-doc/blob/master/main.pdf)
 - 2019-09-16 [pyro.generic](https://docs.google.com/document/d/1pmncWzEpnHcCnGiP50kpRl8oaGW5vcIkZn2jQNJ5g88/edit?usp=sharing)

@@ -1,5 +1,6 @@
 This page collects design documents for Pyro and Pyro subprojects (Funsor, Numpyro, Pyro-api).
 
+- 2020-04-10 [Epidemiological models](https://docs.google.com/document/d/1FmU3-8uAhUDyBDyD2Hyr69slJfm9x14tQPFto683VSw/edit?usp=sharing)
 - 2020-02-12 [pyro.contrib.forecast](https://docs.google.com/document/d/1jqQ_7mCnggqqmICzux2Fr9yvHO5AoVpBdmjNC0i6JAY)
 - 2020-02-06 [Funsors in Pyro & NumPyro](https://docs.google.com/document/d/1krMFBb0Z9J_Ve91QLK0_Y9FNig4hDp15A3m9Az1k01c/edit?usp=sharing)
 - 2020-01-13 [Backend-agnostic Funsor](https://docs.google.com/document/d/1HStc-F668gU8PIYfNiv2jHWeYzz5E_7K7w4c-gRb2es/edit?usp=sharing)

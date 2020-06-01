@@ -1,1 +1,2 @@
-Welcome to the pyro wiki!
+- [Dev meeting minutes](https://docs.google.com/document/d/11fE_kMA398bDBBvYRNGSNa55lG8J-HDmE-5BkfLEqnA/edit?usp=sharing)
+- [Design Documents](https://github.com/pyro-ppl/pyro/wiki/Design-Docs)

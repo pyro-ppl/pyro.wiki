@@ -6,7 +6,7 @@ This page collects design documents for Pyro and Pyro subprojects (Funsor, Numpy
 - 2020-01-13 [Backend-agnostic Funsor](https://docs.google.com/document/d/1HStc-F668gU8PIYfNiv2jHWeYzz5E_7K7w4c-gRb2es/edit?usp=sharing)
 - 2020-01-10 [pyro.barrier](https://github.com/fritzo/barrier-design-doc/blob/master/main.pdf)
 - 2019-09-16 [pyro.generic](https://docs.google.com/document/d/1pmncWzEpnHcCnGiP50kpRl8oaGW5vcIkZn2jQNJ5g88/edit?usp=sharing)
-- 2019-09-09 [Pyro 1.0 release](https://docs.google.com/document/d/e/2PACX-1vTbJXcRbO_hm6S3KorHB3GqkFUinNSVZH7fOSgfvSNC_-WuJgnYb_EqvywZmmRuSCjEcXAD4RlXnqFY/pub)
+- 2019-09-09 [Pyro 1.0 release](https://docs.google.com/document/d/e/2PACX-1vTbJXcRbO_hm6S3KorHB3GqkFUinNSVZH7fOSgfvSNC_-WuJgnYb_EqvywZmmRuSCjEcXAD4RlXnqFY/pub) ([copy](https://docs.google.com/document/d/1zVlAFX11Cj91Rp_DPmcYHgJI8zt7sCSFDyErf-x47YI/edit?usp=sharing))
 - 2019-07-01 [Conditional distributions and transforms](https://docs.google.com/document/d/15hxDQtkupIUfTWDeg5--95p9xRi7JAl6MvDkMy1WAP8/edit?usp=sharing)
 - 2019-01-27 [Functional Tensors](https://docs.google.com/document/d/1NVlfQnNQ0Aebg8vfIGcJKsnSqAhB4bbClQrb5dwm2OM/edit?usp=sharing)
 - 2019-01-25 [Conjugacy in Pyro](https://docs.google.com/document/d/1625HLlJUyaNxQRng3LsixVFqOuUYkK8S6otGVgYEhos/edit?usp=sharing)

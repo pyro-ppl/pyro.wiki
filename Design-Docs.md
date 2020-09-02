@@ -11,7 +11,7 @@ This page collects design documents for Pyro and Pyro subprojects (Funsor, Numpy
 - 2019-07-01 [Conditional distributions and transforms](https://docs.google.com/document/d/15hxDQtkupIUfTWDeg5--95p9xRi7JAl6MvDkMy1WAP8/edit?usp=sharing)
 - 2019-01-27 [Functional Tensors](https://docs.google.com/document/d/1NVlfQnNQ0Aebg8vfIGcJKsnSqAhB4bbClQrb5dwm2OM/edit?usp=sharing)
 - 2019-01-25 [Conjugacy in Pyro](https://docs.google.com/document/d/1625HLlJUyaNxQRng3LsixVFqOuUYkK8S6otGVgYEhos/edit?usp=sharing)
-- 2018-11-03 [pyro.markov](https://docs.google.com/document/d/1qvAVj135OVe33xZxDFTeLyxllfvfzLZ699h7AkukO5c/edit?usp=sharing)
+- 2018-11-03 [pyro.markov](https://docs.google.com/document/d/1EPaKng2zaXfKEK9EIY59CgoIpUiitp3-_XvpNeJY6sM/edit?usp=sharing)
 - 2018-20-29 [Universal variable elimination](https://docs.google.com/document/d/e/2PACX-1vSaupZCJRk4eesRU2ZbydGnXfHpAtb0JRtt97UNssYEWAap_yttic2Hh2b82-G2dLcS55NjRfdc9-f1/pub) ([copy](https://docs.google.com/document/d/16UzD2ZEVw1sSF0tjv_wYynrxLbOOWiLvfJPMGDz0Fhs/edit))
 - 2018-04-27 [Making Pyro compatible with the PyTorch JIT](https://docs.google.com/document/d/1QsPW-RxXBXZ5sySy5Q6FF5P2o5tnvJxlv2ECF2UHm38/edit?usp=sharing)
 - 2018-03-27 [Marginals and Posteriors](https://docs.google.com/document/d/19-P4P0qi7NGldV9McAMHMQAn1a7WacKlOiJn58suKuc/edit?usp=sharing)

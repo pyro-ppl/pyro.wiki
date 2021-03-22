@@ -1,5 +1,6 @@
 This page collects design documents for Pyro and Pyro subprojects (Funsor, Numpyro, Pyro-api).
 
+- 2021-03-19 [Using low rank mass matrix in NumPyro's NUTS](https://docs.google.com/document/d/19Z3sfklfNCat-eH0JkL_46fuF59hL5PgF0JADCAXpqk)
 - 2021-01-30 [Funsor adjoints](https://docs.google.com/document/d/1jbpGwAJLAfTAi6IZyPUSArgXt_Km49573UI7izsDvsE)
 - 2020-07-30 [Phylogeny inference](https://docs.google.com/document/d/12dRH_8a4bUhcvupjVcbLzX-FMmSil9ueIlEDA-dIl_E)
 - 2020-04-10 [Epidemiological models](https://docs.google.com/document/d/1FmU3-8uAhUDyBDyD2Hyr69slJfm9x14tQPFto683VSw/edit?usp=sharing)

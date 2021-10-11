@@ -1,4 +1,4 @@
-This page collects design documents for Pyro and Pyro subprojects (Funsor, Numpyro, Pyro-api).
+This page collects design documents for the Pyro family of projects (Pyro, NumPyro, Funsor, Pyro-api).
 
 - 2021-10-10 [Funsor Trace_ELBO](https://docs.google.com/document/d/14TKyZ08dOG_7YhPbsIsPJ_lWSw2bbJeO72OCDcZR-PE)
 - 2021-09-11 [AutoGaussian guide](https://docs.google.com/document/d/1MVfG0po7M5UB2mNM2In6iKKq_OYNpa_I-FnJncUgXPI)

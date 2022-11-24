@@ -1,5 +1,6 @@
 This page collects design documents for the Pyro family of projects ([Pyro](https://github.com/pyro-ppl/pyro), [NumPyro](https://github.com/pyro-ppl/numpyro), [Funsor](https://github.com/pyro-ppl/funsor), [Pyro-api](https://github.com/pyro-ppl/pyro-api)).
 
+- 2022-11-24 [AutoDiffusion guide](https://docs.google.com/document/d/1zk_fNEiL4Hy1zlOuBapxt4TWjeURBJbbo5CNADwiCmk)
 - 2021-10-10 [Funsor Trace_ELBO](https://docs.google.com/document/d/14TKyZ08dOG_7YhPbsIsPJ_lWSw2bbJeO72OCDcZR-PE)
 - 2021-09-11 [AutoGaussian guide](https://docs.google.com/document/d/1MVfG0po7M5UB2mNM2In6iKKq_OYNpa_I-FnJncUgXPI)
 - 2021-03-19 [Using low rank mass matrix in NumPyro's NUTS](https://docs.google.com/document/d/19Z3sfklfNCat-eH0JkL_46fuF59hL5PgF0JADCAXpqk)
